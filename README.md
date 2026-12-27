@@ -1,10 +1,10 @@
 # ARDUINO
 
-Archivio privato per raccogliere progetti, appunti e sketch realizzati con Arduino e il kit Elegoo.
+A private repository for projects, notes, and sketches created with Arduino and the Elegoo kit.
 
-## Progetti
+## Projects
 
-- [Misuratore di distanza HC-SR04 con LCD e buzzer](progetti/misuratore-distanza-hc-sr04-lcd-buzzer/README.md) — componenti, cablaggio e sketch completo.
-- [Gioco dei riflessi](progetti/gioco_riflessi/README.md) — riconosci il LED acceso e premi il pulsante corrispondente il più velocemente possibile.
+- [HC-SR04 distance meter with LCD and buzzer](projects/distance-meter-hc-sr04-lcd-buzzer/README.md) — components, wiring, and complete sketch.
+- [Reflex game](projects/reflex-game/README.md) — recognize the lit LED and press the matching button as quickly as possible.
 
-I progetti vengono aggiunti o aggiornati su richiesta. Per ogni progetto si possono conservare codice, componenti e istruzioni di collegamento.
+Projects are added or updated on request. Each project can include code, components, and wiring instructions.
