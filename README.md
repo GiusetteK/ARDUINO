@@ -8,5 +8,6 @@ A private repository for projects, notes, and sketches created with Arduino and 
 - [Reflex game](projects/reflex-game/README.md) — recognize the lit LED and press the matching button as quickly as possible.
 - [DC motor and fan control](projects/dc_motor_fan/README.md) — control motor direction, stopping, and speed with a motor driver.
 - [Joystick coordinates](projects/joystick_coordinates/README.md) — read the X and Y analog values and the joystick button state.
+- [Joystick LCD menu](projects/joystick_lcd_menu/README.md) — browse joystick readings and directions on a 16×2 LCD, with an idle screen.
 
 Projects are added or updated on request. Each project can include code, components, and wiring instructions.
