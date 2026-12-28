@@ -10,5 +10,6 @@ A private repository for projects, notes, and sketches created with Arduino and 
 - [Joystick coordinates](projects/joystick_coordinates/README.md) — read the X and Y analog values and the joystick button state.
 - [Joystick LCD menu](projects/joystick_lcd_menu/README.md) — browse joystick readings and directions on a 16×2 LCD, with an idle screen.
 - [Simon Says with LCD](projects/simon_says_lcd/README.md) — memorize and repeat an increasingly long sequence of colored LEDs.
+- [Simulated Wi-Fi network list](projects/wifi_network_simulator/README.md) — browse fictional network entries and run a pretend scan with the joystick.
 
 Projects are added or updated on request. Each project can include code, components, and wiring instructions.
