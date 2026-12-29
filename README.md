@@ -9,6 +9,7 @@ A private repository for projects, notes, and sketches created with Arduino and 
 - [HC-SR04 distance meter with LCD and buzzer](projects/distance-meter-hc-sr04-lcd-buzzer/README.md) — components, wiring, and complete sketch.
 - [Joystick coordinates](projects/joystick_coordinates/README.md) — read the X and Y analog values and the joystick button state.
 - [Joystick LCD menu](projects/joystick_lcd_menu/README.md) — browse joystick readings and directions on a 16×2 LCD, with an idle screen.
+- [Automatic night light](projects/ldr_led_automatic/README.md) — switch an LED on in the dark using a photoresistor and a light threshold with hysteresis.
 - [Tilt switch alarm](projects/tilt_switch_alarm/README.md) — trigger a latched buzzer and flashing LED when a tilt ball switch detects movement.
 - [Simon Says with LCD](projects/simon_says_lcd/README.md) — memorize and repeat an increasingly long sequence of colored LEDs.
 - [Simulated Wi-Fi network list](projects/wifi_network_simulator/README.md) — browse fictional network entries and run a pretend scan with the joystick.
